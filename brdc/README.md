@@ -30,9 +30,6 @@ chmod +x get_brdc.sh
 
 # Download into ./rinex, searching up to 5 days back
 ./get_brdc.sh -d rinex -n 5
-
-# Pass the downloaded file directly to bladeGPS
-./bladegps -e "$(./get_brdc.sh -d rinex)" -l 35.27,137.01,100
 ```
 
 ## How it works
