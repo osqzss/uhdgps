@@ -52,13 +52,3 @@ stdout, so the output can be used directly in other commands.
 
 - `0`: file found (downloaded or already present)
 - `1`: no file found within `MAXDAYS` days, or a required tool is missing
-
-## Notes
-
-- The daily file for a given day is normally published only after that day
-  is over, so the newest file found is usually yesterday's. Its ephemerides
-  may not fully cover the current time for real-time simulation.
-- bladeGPS reads RINEX 2 navigation files only. IGS is moving to RINEX 3
-  (`BRDC00IGS_R_YYYYDDD0000_01D_MN.rnx.gz`). If the RINEX 2 `brdc` files stop
-  being published, a conversion step or RINEX 3 support in bladeGPS will be
-  needed.
